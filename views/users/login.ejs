@@ -1,0 +1,22 @@
+<% layout("/layouts/boilerplate") %>
+<h1 class="col-6 offset-3">Login</h1>
+
+<div class="row mt-3">
+  <div class="col-6 offset-3">
+    <!-- Corrected form action URL to match the Express route prefix -->
+    <form action="/user/login" method="post" class="needs-validation" novalidate>
+      <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <input id="username" name="username" type="text" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input id="password" name="password" type="text" class="form-control" required>
+      </div>
+      <!-- The submit button is now correctly placed inside the form -->
+      <button type="submit" class="btn btn-success">Login</button>
+    </form>
+  </div>
+</div>
+r><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
